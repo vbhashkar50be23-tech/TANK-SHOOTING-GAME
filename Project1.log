@@ -1,0 +1,11 @@
+﻿  test.cpp
+C:\Users\vivek\source\repos\Project1\Project1\test.cpp(61,35): error C2039: 'to_string': is not a member of 'std'
+      C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.42.34433\include\vector(29,1):
+      see declaration of 'std'
+  
+C:\Users\vivek\source\repos\Project1\Project1\test.cpp(61,35): error C3861: 'to_string': identifier not found
+C:\Users\vivek\source\repos\Project1\Project1\test.cpp(82,31): error C2039: 'to_string': is not a member of 'std'
+      C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.42.34433\include\vector(29,1):
+      see declaration of 'std'
+  
+C:\Users\vivek\source\repos\Project1\Project1\test.cpp(82,31): error C3861: 'to_string': identifier not found
